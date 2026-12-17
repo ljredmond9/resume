@@ -15,7 +15,7 @@ cv:
 
     skills:
       - label: Languages
-        details: Java, Scala, Python, Rust, C#, Typescript, Go
+        details: Java, Scala, Python, Rust, C#, Typescript, Go, Swift
       
       - label: Architecture
         details: Microservices, Event-Driven, Serverless, RESTful APIs, WebSockets
@@ -84,7 +84,13 @@ cv:
         highlights:
           - "2nd major: Mathematics"
           - "Honors: Summa Cum Laude, GPA: 3.91/4.0"
-    
+
+    certifications:
+      - name: AWS Certified Solutions Architect – Associate
+        date: 2026-05
+      - name: AWS Certified Developer – Associate
+        date: 2026-02
+
     projects:
       - name: Jargo
         date: 2026
@@ -92,7 +98,14 @@ cv:
           - A build tool for Java, built with Rust and inspired by Cargo.
           - Focuses on speed, reliability, and a great developer experience.
           - Automated release process with changelog generation and binary distribution via GitHub Actions.
-          - Currently under development
+          - Currently under development (github.com/ljredmond9/jargo)
+
+      - name: DockSwitch
+        date: 2026
+        highlights:
+          - A Mac daemon that seamlessly hands off Magic accessories between computers in response to USB connection events.
+          - Built with Swift, IOKit, and blueutil.
+          - Open source project available on GitHub (github.com/ljredmond9/DockSwitch)
 
 design:
   theme: engineeringresumes
